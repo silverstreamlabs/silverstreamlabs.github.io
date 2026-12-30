@@ -4,128 +4,167 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open Shelf: Widgets &amp; Wallet — SilverStream Labs</title>
-  <meta name="description" content="Open Shelf turns your Android home screen and screen edge into an offline-first utility hub with QR & PromptPay wallet, widgets, parking pin, auto-save notes, and senior-friendly Easy Mode.">
+  <meta name="description" content="Open Shelf turns your Android home screen and screen edge into an offline-first utility hub with QR & PromptPay wallet, widgets, parking pin, auto-save notes, and Easy Mode.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Thai:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Geist:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@300;400;500&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap nav-inner">
-      <a class="brand" href="../">
-        <span class="brand-mark" aria-hidden="true">SS</span>
-        <span>SilverStream Labs</span>
+    <div class="wrap nav-bar">
+      <a class="wordmark" href="../">
+        <img class="wordmark__mark" src="../assets/logo-mark.png" alt="" width="30" height="30">
+        <span class="wordmark__text">SilverStream Labs</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a class="nav-link" href="../">Studio</a>
-        <a class="nav-link" href="./" aria-current="page">Open Shelf</a>
-        <a class="nav-link" href="./privacy-policy/">Privacy</a>
-        <a class="nav-link" href="./terms-of-service/">Terms</a>
-        <div class="lang-toggle" role="group" aria-label="Language">
+      <div class="nav-right">
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="./" aria-current="page">Open Shelf</a></li>
+            <li><a href="./privacy-policy/">Privacy</a></li>
+            <li><a href="./terms-of-service/">Terms</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
           <button type="button" class="lang-btn" data-set-lang="th" aria-pressed="false">ไทย</button>
         </div>
-      </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap">
-        <div class="eyebrow">Android 10+ · Offline-First Utility · Zero Ads</div>
-        <h1 class="hero-title">Open Shelf: Widgets &amp; Wallet</h1>
-        <p class="hero-lead" data-lang="en">
-          Your everyday dashboard, loyalty &amp; payment QR wallet, parking pin, auto-save notes, and emergency tools — one swipe away from your home screen or screen edge.
-        </p>
-        <p class="hero-lead" data-lang="th">
-          รวมเครื่องมือที่ใช้ทุกวันไว้ในหน้าเดียว ทั้งวิดเจ็ตหน้าโฮม กระเป๋าบัตรสมาชิก/พร้อมเพย์ ปักหมุดที่จอดรถ โน้ตบันทึกอัตโนมัติ และชุดเครื่องมือฉุกเฉิน ทำงานแบบออฟไลน์ 100% ไร้โฆษณา
-        </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.mapman.shelf" rel="noopener noreferrer">
-            <span data-lang="en">Google Play</span>
-            <span data-lang="th">ดูบน Google Play</span>
-          </a>
-          <a class="btn btn-secondary" href="./privacy-policy/">Privacy Policy</a>
-          <a class="btn btn-secondary" href="./terms-of-service/">Terms of Service</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head">
+    <section class="hero-diptych">
+      <div class="wrap hero-diptych__grid">
+        <div class="hero-diptych__copy">
           <div>
-            <div class="section-kicker">Core Modules</div>
-            <h2 class="section-title" data-lang="en">Everything Essential, Nothing Bloated</h2>
-            <h2 class="section-title" data-lang="th">ครบทุกเครื่องมือจำเป็น โดยไม่หนักเครื่อง</h2>
+            <h1 class="hero-title">Open Shelf: Widgets &amp; Wallet</h1>
           </div>
-          <span class="badge">Package: com.mapman.shelf</span>
-        </div>
-
-        <div class="grid-3">
-          <div class="card">
-            <div class="section-kicker">Wallet</div>
-            <h3 data-lang="en">Cards, Wi-Fi &amp; Payment QR</h3>
-            <h3 data-lang="th">บัตรสมาชิก, Wi-Fi และพร้อมเพย์</h3>
-            <p data-lang="en">Store QR Code, Code 128, EAN-13, UPC-A, PDF417, Aztec, Wi-Fi QR, PromptPay (TH), and global payment QRs. Scan via camera or decode directly from screenshots, with automatic 100% checkout brightness.</p>
-            <p data-lang="th">เก็บบัตรสมาชิก บาร์โค้ด Wi-Fi QR และ QR รับเงิน/พร้อมเพย์ สแกนได้ทั้งจากกล้องและถอดรหัสจากภาพ Screenshot ในเครื่อง พร้อมเร่งแสงจอ 100% อัตโนมัติตอนยื่นสแกน</p>
-          </div>
-
-          <div class="card">
-            <div class="section-kicker">Shelf &amp; Widgets</div>
-            <h3 data-lang="en">5 Home Widgets &amp; Edge Swipe</h3>
-            <h3 data-lang="th">วิดเจ็ต 5 แบบ + ปัดขอบจอ</h3>
-            <p data-lang="en">Glanceable Weather, Live Currency Converter with offline fallback, Data/Storage/Battery/Step gauges with custom thresholds, Pin Apps with Safe Banking auto-pause, and an optional Edge Swipe handle.</p>
-            <p data-lang="th">ดูสภาพอากาศ แปลงสกุลเงิน เกจเน็ต/พื้นที่/แบตเตอรี่/ก้าวเดิน ปักหมุดแอปและแอปธนาคารที่ซ่อนแถบขอบจออัตโนมัติ เรียกใช้ได้ทั้งจากวิดเจ็ตและปัดขอบจอ</p>
-          </div>
-
-          <div class="card">
-            <div class="section-kicker">Daily &amp; Care</div>
-            <h3 data-lang="en">Notes, Parking &amp; Emergency Kit</h3>
-            <h3 data-lang="th">โน้ต ที่จอดรถ และชุดฉุกเฉิน</h3>
-            <p data-lang="en">Auto-saved notes &amp; voice memos with timestamps, 1-tap GPS parking pin &amp; Google Maps share-back, Easy Mode for seniors, Emergency Kit (Torch, Morse SOS Flash, Siren, Medical ID, SOS dialer), and Caregiver PIN.</p>
-            <p data-lang="th">โน้ตและโน้ตเสียงบันทึกอัตโนมัติพร้อมวันเวลา ปักหมุดที่จอดรถและแชร์พิกัดจาก Google Maps โหมดผู้สูงอายุ ชุดฉุกเฉิน (ไฟฉาย/แฟลช SOS/ไซเรน/ข้อมูลแพทย์/SOS) และ Caregiver PIN</p>
+          <div>
+            <p class="hero-lead" data-lang="en">
+              One private offline shelf for daily essentials — QR &amp; PromptPay wallet, parking pin, auto-saved notes, system gauges, five home widgets, and an Emergency Kit built for clarity at every age.
+            </p>
+            <p class="hero-lead" data-lang="th">
+              ศูนย์รวมเครื่องมือประจำวันแบบออฟไลน์ — กระเป๋าบัตรสมาชิก/พร้อมเพย์ ปักหมุดที่จอดรถ โน้ตบันทึกอัตโนมัติ แดชบอร์ดระบบ วิดเจ็ต 5 แบบ และชุดฉุกเฉินที่อ่านง่ายสำหรับทุกวัย
+            </p>
+            <div class="action-row">
+              <a class="cta-primary" href="https://play.google.com/store/apps/details?id=com.mapman.shelf" rel="noopener noreferrer">
+                <span data-lang="en">Google Play ↗</span>
+                <span data-lang="th">ดูบน Google Play ↗</span>
+              </a>
+              <a class="cta-link" href="./privacy-policy/">Privacy Policy</a>
+              <a class="cta-link" href="./terms-of-service/">Terms of Service</a>
+            </div>
           </div>
         </div>
+
+        <aside class="hero-diptych__emblem">
+          <table class="spec-sheet tnum" style="margin-top:0;">
+            <tbody>
+              <tr>
+                <th>App ID</th>
+                <td class="mono">com.mapman.shelf</td>
+              </tr>
+              <tr>
+                <th>Android</th>
+                <td>10+ (API 29–35)</td>
+              </tr>
+              <tr>
+                <th>Ads / SDKs</th>
+                <td>None</td>
+              </tr>
+              <tr>
+                <th>Languages</th>
+                <td>EN · ไทย · ES · हिन्दी</td>
+              </tr>
+              <tr>
+                <th>Support</th>
+                <td><a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </aside>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <div class="grid-2">
-          <div class="card">
-            <div class="section-kicker">Pricing</div>
-            <h3 data-lang="en">Free Forever + One-Time Pro</h3>
-            <h3 data-lang="th">ฟรีตลอดไป + Pro จ่ายครั้งเดียวจบ</h3>
-            <p data-lang="en">No ads and no recurring subscriptions. Core cards, notes, widgets, parking, and SOS emergency tools are free forever. An optional one-time Google Play unlock adds extra slots, Translucent theme, custom dashboard colors, Edge Swipe, Caregiver PIN, and AES-256-GCM encrypted backups.</p>
-            <p data-lang="th">ไม่มีโฆษณาและไม่มีรายเดือน ฟีเจอร์หลักรวมถึงปุ่มฉุกเฉิน SOS ใช้ฟรีตลอดไป หากต้องการเพิ่มจำนวนบัตร/สถานที่/แอป ธีมโปร่งใส สีแดชบอร์ดปรับเอง แถบปัดขอบจอ Caregiver PIN และการสำรองข้อมูลเข้ารหัส สามารถปลดล็อก Pro แบบจ่ายครั้งเดียวผ่าน Google Play</p>
-          </div>
-
-          <div class="card">
-            <div class="section-kicker">Support &amp; Legal</div>
-            <h3 data-lang="en">Documentation &amp; Contact</h3>
-            <h3 data-lang="th">เอกสารและช่องทางติดต่อ</h3>
-            <ul class="check-list">
-              <li><strong>Privacy Policy:</strong> <a href="./privacy-policy/">silverstreamlabs.github.io/openshelf/privacy-policy/</a></li>
-              <li><strong>Terms of Service:</strong> <a href="./terms-of-service/">silverstreamlabs.github.io/openshelf/terms-of-service/</a></li>
-              <li><strong>Languages:</strong> English, ไทย, Español, हिन्दी</li>
-              <li><strong>Support Email:</strong> <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></li>
-            </ul>
-          </div>
+    <section class="band">
+      <div class="wrap split-row">
+        <div class="split-row__aside">
+          <h2 data-lang="en">What is inside</h2>
+          <h2 data-lang="th">ความสามารถหลักในแอป</h2>
         </div>
+
+        <ul class="ruled-list">
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Card &amp; QR Wallet</span>
+            <span class="ruled-list__term" data-lang="th">กระเป๋าบัตรและ QR</span>
+            <p class="ruled-list__desc" data-lang="en">Store loyalty barcodes (QR Code, Code 128, EAN-13, UPC-A, PDF417, Aztec), Wi-Fi QR, Thai PromptPay, and global payment QRs. Scan via camera or decode directly from screenshots offline, with automatic 100% checkout brightness and optional biometric lock.</p>
+            <p class="ruled-list__desc" data-lang="th">เก็บบัตรสมาชิก บาร์โค้ด Wi-Fi QR พร้อมเพย์ และ QR รับเงินสากล สแกนจากกล้องหรือถอดรหัสจากภาพ Screenshot ในเครื่องได้ทันที พร้อมเร่งแสงหน้าจอ 100% อัตโนมัติตอนยื่นสแกนและล็อกด้วยลายนิ้วมือได้</p>
+          </li>
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Widgets &amp; Edge Swipe</span>
+            <span class="ruled-list__term" data-lang="th">วิดเจ็ต 5 แบบและปัดขอบจอ</span>
+            <p class="ruled-list__desc" data-lang="en">Five resizable home widgets (Shelf Hub, Dashboard, Quick Deck, Parking, Card Wallet) plus an optional screen-edge handle. Includes Safe Banking auto-pause so the edge overlay hides automatically when you open banking apps.</p>
+            <p class="ruled-list__desc" data-lang="th">วิดเจ็ตหน้าโฮม 5 แบบปรับขนาดได้ พร้อมแถบปัดขอบจอที่ซ่อนตัวเองอัตโนมัติเมื่อเปิดแอปธนาคาร (Safe Banking Auto-Pause)</p>
+          </li>
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Auto-Save Notes &amp; Parking</span>
+            <span class="ruled-list__term" data-lang="th">โน้ตบันทึกอัตโนมัติและที่จอดรถ</span>
+            <p class="ruled-list__desc" data-lang="en">Notes and voice memos auto-save continuously with creation and update timestamps. Parking pins record GPS coordinates, floor/zone, timer, photo, or accept shared pins directly from Google Maps.</p>
+            <p class="ruled-list__desc" data-lang="th">โน้ตและโน้ตเสียงบันทึกอัตโนมัติพร้อมวันเวลาที่สร้างและแก้ไข หมุดที่จอดรถบันทึกพิกัด ชั้น/โซน เวลา รูปถ่าย และรับการแชร์พิกัดจาก Google Maps ได้ทันที</p>
+          </li>
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Senior Mode &amp; Emergency Kit</span>
+            <span class="ruled-list__term" data-lang="th">โหมดผู้สูงอายุและชุดฉุกเฉิน</span>
+            <p class="ruled-list__desc" data-lang="en">Easy Mode enlarges touch targets and scales cleanly at 2.0× system font size. Includes Torch, Morse SOS Flash, Siren, Medical ID / ICE card, 2-second hold SOS dialer, and optional Caregiver PIN protection.</p>
+            <p class="ruled-list__desc" data-lang="th">Easy Mode ปุ่มใหญ่รองรับการขยายฟอนต์ 2.0× พร้อมชุดฉุกเฉิน (ไฟฉาย, แฟลช Morse SOS, ไซเรน, ข้อมูลแพทย์/ICE, ปุ่ม SOS กดค้าง 2 วิ) และ Caregiver PIN</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap split-row">
+        <div class="split-row__aside">
+          <h2 data-lang="en">Free &amp; One-Time Pro</h2>
+          <h2 data-lang="th">เวอร์ชันฟรีและ Pro จ่ายครั้งเดียว</h2>
+          <p data-lang="en">No ads and no recurring subscriptions.</p>
+          <p data-lang="th">ไร้โฆษณาและไม่มีค่าบริการรายเดือน</p>
+        </div>
+
+        <table class="spec-sheet tnum">
+          <tbody>
+            <tr>
+              <th>Free Forever</th>
+              <td data-lang="en">All core shelf cards, 5 widgets, Scout Search, Emergency Kit &amp; SOS, Weather, Currency, Auto-Save Notes, up to 4 cards, 4 pinned apps, and 3 saved places.</td>
+              <td data-lang="th">การ์ดหลักครบทุกตัว วิดเจ็ต 5 แบบ ค้นหาออฟไลน์ ชุดฉุกเฉินและ SOS สภาพอากาศ แปลงสกุลเงิน โน้ตบันทึกอัตโนมัติ บัตรสูงสุด 4 ใบ ปักหมุดแอป 4 แอป และสถานที่โปรด 3 แห่ง</td>
+            </tr>
+            <tr>
+              <th>Pro (One-Time)</th>
+              <td data-lang="en">Expanded wallet &amp; app slots, Translucent theme, custom dashboard thresholds/colors, Edge Swipe handle, Float Popup Switcher, Caregiver PIN, and AES-256-GCM encrypted backup.</td>
+              <td data-lang="th">ปลดล็อกจำนวนบัตร/แอป/สถานที่ ธีมโปร่งใส สีเกจแดชบอร์ดปรับเอง แถบปัดขอบจอ Float Popup Switcher ระบบ Caregiver PIN และสำรองข้อมูลเข้ารหัส AES-256-GCM</td>
+            </tr>
+            <tr>
+              <th>Documentation</th>
+              <td>
+                <a href="./privacy-policy/">Privacy Policy</a> ·
+                <a href="./terms-of-service/">Terms of Service</a> ·
+                <a href="mailto:silverstreamlabs.app@gmail.com">Support Email</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <div class="footer-brand">Open Shelf by SilverStream Labs</div>
-        <p class="footer-sub">Support: <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></p>
-      </div>
-      <div class="footer-links">
-        <a href="../">Studio Home</a>
+    <div class="wrap colophon">
+      <span>Open Shelf by SilverStream Labs · <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></span>
+      <div class="colophon__links">
+        <a href="../">Studio</a>
         <a href="./privacy-policy/">Privacy Policy</a>
         <a href="./terms-of-service/">Terms of Service</a>
       </div>

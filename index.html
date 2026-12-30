@@ -3,191 +3,188 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SilverStream Labs — Independent Mobile Utility &amp; Game Studio</title>
-  <meta name="description" content="SilverStream Labs builds offline-first Android utilities and thoughtful indie games with zero ad clutter and strict respect for user privacy.">
+  <title>SilverStream Labs — Independent Software Studio, Bangkok</title>
+  <meta name="description" content="SilverStream Labs is an independent software studio in Bangkok building offline-first Android utilities and focused games with zero ad tracking.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Thai:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Geist:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Thai:wght@300;400;500&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap nav-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">SS</span>
-        <span>SilverStream Labs</span>
+    <div class="wrap nav-bar">
+      <a class="wordmark" href="./" aria-current="page">
+        <img class="wordmark__mark" src="./assets/logo-mark.png" alt="" width="30" height="30">
+        <span class="wordmark__text">SilverStream Labs</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a class="nav-link" href="./" aria-current="page">Studio</a>
-        <a class="nav-link" href="./openshelf/">Open Shelf</a>
-        <a class="nav-link" href="./openshelf/privacy-policy/">Privacy</a>
-        <a class="nav-link" href="./openshelf/terms-of-service/">Terms</a>
-        <div class="lang-toggle" role="group" aria-label="Language">
+      <div class="nav-right">
+        <nav aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="./openshelf/">Open Shelf</a></li>
+            <li><a href="./openshelf/privacy-policy/">Privacy</a></li>
+            <li><a href="./openshelf/terms-of-service/">Terms</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
           <button type="button" class="lang-btn" data-set-lang="th" aria-pressed="false">ไทย</button>
         </div>
-      </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="wrap">
-        <div class="eyebrow">Independent Studio · Bangkok, Thailand</div>
-        <h1 class="hero-title" data-lang="en">Calm, private tools built to work offline first.</h1>
-        <h1 class="hero-title" data-lang="th">ซอฟต์แวร์ที่เรียบง่าย เป็นส่วนตัว และใช้งานได้แม้ออฟไลน์</h1>
-        <p class="hero-lead" data-lang="en">
-          SilverStream Labs crafts everyday Android utility apps and independent games designed for clarity, accessibility, and zero ad tracking.
-        </p>
-        <p class="hero-lead" data-lang="th">
-          SilverStream Labs พัฒนาแอปเครื่องมือประจำวันบน Android และเกมอิสระ โดยเน้นความชัดเจน ใช้งานง่ายแม้สำหรับผู้สูงอายุ ไม่มีโฆษณา และไม่เก็บข้อมูลส่วนตัวขึ้นคลาวด์
-        </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="./openshelf/">
-            <span data-lang="en">Explore Open Shelf</span>
-            <span data-lang="th">ดูรายละเอียด Open Shelf</span>
-          </a>
-          <a class="btn btn-secondary" href="mailto:silverstreamlabs.app@gmail.com">
-            <span data-lang="en">Contact Support</span>
-            <span data-lang="th">ติดต่อฝ่ายสนับสนุน</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="apps">
-      <div class="wrap">
-        <div class="section-head">
+    <section class="hero-diptych">
+      <div class="wrap hero-diptych__grid">
+        <div class="hero-diptych__copy">
           <div>
-            <div class="section-kicker">Apps &amp; Projects</div>
-            <h2 class="section-title" data-lang="en">Featured Products</h2>
-            <h2 class="section-title" data-lang="th">แอปพลิเคชันและผลงาน</h2>
+            <h1 class="hero-title" data-lang="en">Quiet tools built to stay on your device.</h1>
+            <h1 class="hero-title" data-lang="th">ซอฟต์แวร์ที่เงียบ เรียบ และเก็บข้อมูลไว้กับคุณ</h1>
           </div>
-          <span class="badge badge-accent">Android · Offline-First</span>
-        </div>
-
-        <div class="grid-2">
-          <article class="card card-featured">
-            <div class="card-meta">
-              <span class="badge badge-accent">Android 10+ · Utility</span>
-              <span class="badge">com.mapman.shelf</span>
-            </div>
-            <h3>Open Shelf: Widgets &amp; Wallet</h3>
-            <p data-lang="en">
-              A fast, private utility shelf, home widget suite, and screen-edge launcher built for daily speed and senior-friendly readability — with zero ads and zero cloud accounts.
+          <div>
+            <p class="hero-lead" data-lang="en">
+              SilverStream Labs is an independent software studio in Bangkok. We build offline-first Android utilities and small games — without ad SDKs, cloud accounts, or subscription walls.
             </p>
-            <p data-lang="th">
-              ศูนย์รวมทางลัด วิดเจ็ตหน้าโฮม และแถบปัดขอบจอที่ทำงานแบบออฟไลน์เป็นหลัก รวมบัตรสมาชิก/พร้อมเพย์ จอดรถ โน้ต และชุดฉุกเฉินไว้ในที่เดียวแบบไร้โฆษณา
+            <p class="hero-lead" data-lang="th">
+              SilverStream Labs เป็นสตูดิโอพัฒนาซอฟต์แวร์อิสระในกรุงเทพฯ เราสร้างแอปเครื่องมือประจำวันบน Android และเกมขนาดเล็กที่ทำงานได้แม้ออฟไลน์ ไม่มีโฆษณา ไม่มีบัญชีคลาวด์ และไม่ผูกมัดรายเดือน
             </p>
-            <ul class="pill-list">
-              <li>5 Home Widgets</li>
-              <li>QR &amp; PromptPay Wallet</li>
-              <li>1-Tap Parking Pin</li>
-              <li>Auto-Save Notes</li>
-              <li>Easy Mode &amp; Emergency Kit</li>
-              <li>EN / TH / ES / HI</li>
-            </ul>
-            <div class="actions">
-              <a class="btn btn-primary" href="./openshelf/">
-                <span data-lang="en">App Details</span>
-                <span data-lang="th">ดูข้อมูลแอป</span>
+            <div class="action-row">
+              <a class="cta-primary" href="./openshelf/">
+                <span data-lang="en">Explore Open Shelf →</span>
+                <span data-lang="th">ดูรายละเอียด Open Shelf →</span>
               </a>
-              <a class="btn btn-secondary" href="./openshelf/privacy-policy/">Privacy Policy</a>
+              <a class="cta-link" href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>
             </div>
-          </article>
-
-          <article class="card">
-            <div class="card-meta">
-              <span class="badge">Studio Pipeline</span>
-              <span class="badge">In Development</span>
-            </div>
-            <h3 data-lang="en">Upcoming Utilities &amp; Indie Games</h3>
-            <h3 data-lang="th">ผลงานและเกมอิสระที่กำลังพัฒนา</h3>
-            <p data-lang="en">
-              Alongside Open Shelf, SilverStream Labs develops focused puzzle and arcade games plus small single-purpose tools — all following the same transparent, respectful software standard.
-            </p>
-            <p data-lang="th">
-              นอกจาก Open Shelf เรายังพัฒนาเกมแนว Puzzle และ Arcade รวมถึงเครื่องมือขนาดเล็กเฉพาะทาง โดยยึดมาตรฐานเดียวกันคือ ทำงานลื่น โปร่งใส และเคารพความเป็นส่วนตัวของผู้ใช้
-            </p>
-            <ul class="check-list">
-              <li data-lang="en"><strong>Local-first storage:</strong> Your personal data stays on your device.</li>
-              <li data-lang="en"><strong>Honest pricing:</strong> Core utility features remain free; optional one-time upgrades replace subscription fatigue.</li>
-              <li data-lang="en"><strong>Accessible by default:</strong> Tested for large system fonts, display scaling, and one-handed reach.</li>
-              <li data-lang="th"><strong>เก็บข้อมูลในเครื่องเป็นหลัก:</strong> ไม่บังคับสมัครบัญชีและไม่ส่งข้อมูลส่วนตัวขึ้นเซิร์ฟเวอร์</li>
-              <li data-lang="th"><strong>ราคาตรงไปตรงมา:</strong> ฟีเจอร์หลักใช้ฟรี และอัปเกรดแบบจ่ายครั้งเดียวจบแทนรายเดือน</li>
-              <li data-lang="th"><strong>ออกแบบเพื่อทุกคน:</strong> ทดสอบการขยายฟอนต์ระบบขนาดใหญ่และการใช้งานมือเดียว</li>
-            </ul>
-          </article>
+          </div>
         </div>
+
+        <figure class="hero-diptych__emblem" style="margin:0;">
+          <img
+            class="studio-lockup"
+            src="./assets/logo-lockup.png"
+            alt="SilverStream Labs emblem"
+            width="680"
+            height="675"
+            fetchpriority="high"
+          >
+          <figcaption class="emblem-caption">BANGKOK · INDEPENDENT SOFTWARE</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="section" id="principles">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Principles</div>
-            <h2 class="section-title" data-lang="en">How We Build Software</h2>
-            <h2 class="section-title" data-lang="th">แนวทางการพัฒนาของเรา</h2>
+    <section class="band" id="work">
+      <div class="wrap split-row">
+        <div class="split-row__aside">
+          <h2>Open Shelf</h2>
+          <p data-lang="en">Offline-first quick utility shelf, home widgets, and QR wallet for Android.</p>
+          <p data-lang="th">ศูนย์รวมทางลัด วิดเจ็ตหน้าโฮม และกระเป๋าบัตร QR แบบออฟไลน์สำหรับ Android</p>
+          <div class="meta-stack">
+            <span>Package: com.mapman.shelf</span>
+            <span>Platform: Android 10+</span>
+            <span>Model: Free + One-Time Pro</span>
+          </div>
+          <div class="link-stack">
+            <a class="cta-link" href="./openshelf/">
+              <span data-lang="en">Read product overview →</span>
+              <span data-lang="th">อ่านรายละเอียดทั้งหมด →</span>
+            </a>
+            <a class="cta-link" href="./openshelf/privacy-policy/">Privacy Policy ↗</a>
+            <a class="cta-link" href="./openshelf/terms-of-service/">Terms of Service ↗</a>
           </div>
         </div>
-        <div class="grid-3">
-          <div class="card">
-            <div class="section-kicker">01 · Privacy</div>
-            <h3 data-lang="en">Zero Ads, Zero Trackers</h3>
-            <h3 data-lang="th">ไร้โฆษณา ไร้ตัวติดตาม</h3>
-            <p data-lang="en">No advertising SDKs, no behavioral analytics, and no hidden background profiling. Optional backups use AES-256-GCM encryption you control.</p>
-            <p data-lang="th">ไม่ฝัง SDK โฆษณา ไม่เก็บสถิติพฤติกรรมผู้ใช้ การสำรองข้อมูลใช้การเข้ารหัส AES-256-GCM ด้วยรหัสผ่านที่คุณตั้งเอง</p>
-          </div>
-          <div class="card">
-            <div class="section-kicker">02 · Resilience</div>
-            <h3 data-lang="en">Offline-First Speed</h3>
-            <h3 data-lang="th">เร็วและพร้อมใช้แม้ออฟไลน์</h3>
-            <p data-lang="en">Cards, barcodes, notes, parking pins, and emergency tools open instantly in basements, parking garages, or flights with no signal.</p>
-            <p data-lang="th">บัตรสมาชิก บาร์โค้ด โน้ต หมุดจอดรถ และชุดฉุกเฉินเปิดใช้ได้ทันทีแม้ในลานจอดรถใต้ดินหรือตอนไม่มีสัญญาณเน็ต</p>
-          </div>
-          <div class="card">
-            <div class="section-kicker">03 · Clarity</div>
-            <h3 data-lang="en">Built for All Ages</h3>
-            <h3 data-lang="th">อ่านชัด ใช้ง่ายทุกวัย</h3>
-            <p data-lang="en">High-contrast typography, safe-area layout aware of camera cutouts, and Easy Mode with large touch targets for seniors and families.</p>
-            <p data-lang="th">ตัวอักษรคมชัด จัดวางหลบมุมกล้อง/รอยบาก และมี Easy Mode ปุ่มใหญ่สำหรับผู้สูงอายุและทุกคนในครอบครัว</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="contact">
-      <div class="wrap">
-        <div class="card">
-          <div class="section-kicker">Support &amp; Legal</div>
-          <h2 class="section-title" data-lang="en">Get in Touch</h2>
-          <h2 class="section-title" data-lang="th">ติดต่อสอบถามและเอกสารทางกฎหมาย</h2>
+        <div>
           <p data-lang="en">
-            For app support, bug reports, privacy inquiries, or Google Play assistance, email
-            <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>.
+            Open Shelf gathers the tools people actually open five times a day — loyalty barcodes, Thai PromptPay and global payment QRs, GPS parking pins, auto-saved notes, weather, currency rates, and a senior-friendly Emergency Kit — reachable from five resizable home widgets or an optional screen-edge handle.
           </p>
           <p data-lang="th">
-            หากพบปัญหาการใช้งาน ต้องการสอบถามเรื่องความเป็นส่วนตัว หรือแนะนำฟีเจอร์ใหม่ ติดต่อได้ที่
-            <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>
+            Open Shelf รวมเครื่องมือที่ใช้บ่อยที่สุดในแต่ละวัน — บัตรสมาชิก บาร์โค้ด พร้อมเพย์และ QR รับเงินสากล หมุดที่จอดรถ โน้ตบันทึกอัตโนมัติ สภาพอากาศ แปลงสกุลเงิน และชุดเครื่องมือฉุกเฉินสำหรับผู้สูงอายุ — เรียกใช้ได้ทันทีจากวิดเจ็ต 5 แบบหรือแถบปัดขอบจอ
           </p>
-          <div class="actions">
-            <a class="btn btn-primary" href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>
-            <a class="btn btn-secondary" href="./openshelf/privacy-policy/">Open Shelf Privacy Policy</a>
-            <a class="btn btn-secondary" href="./openshelf/terms-of-service/">Open Shelf Terms of Service</a>
+          <table class="spec-sheet tnum">
+            <tbody>
+              <tr>
+                <th>Wallet</th>
+                <td data-lang="en">QR Code, Code 128, EAN-13, UPC-A, PDF417, Aztec, Wi-Fi QR, PromptPay (TH) — camera scan or offline screenshot decode</td>
+                <td data-lang="th">รองรับ QR, Code 128, EAN-13, UPC-A, PDF417, Aztec, Wi-Fi QR และพร้อมเพย์ สแกนจากกล้องหรือถอดรหัสจากภาพ Screenshot ในเครื่อง</td>
+              </tr>
+              <tr>
+                <th>Storage</th>
+                <td data-lang="en">100% on-device local storage · optional AES-256-GCM encrypted backup exports</td>
+                <td data-lang="th">เก็บข้อมูลในเครื่อง 100% · ส่งออกไฟล์สำรองเข้ารหัส AES-256-GCM ด้วยรหัสผ่านของคุณเอง</td>
+              </tr>
+              <tr>
+                <th>Privacy</th>
+                <td data-lang="en">0 ad SDKs · 0 analytics trackers · no cloud accounts · HTTPS-only weather &amp; rates</td>
+                <td data-lang="th">ไม่มี SDK โฆษณา · ไม่มีตัวติดตาม · ไม่ต้องสมัครบัญชี · เชื่อมต่อ HTTPS เฉพาะอากาศและอัตราแลกเปลี่ยน</td>
+              </tr>
+              <tr>
+                <th>Accessibility</th>
+                <td data-lang="en">Easy Mode for seniors, 2.0× font scaling support, Caregiver PIN, and 4 locales (EN, TH, ES, HI)</td>
+                <td data-lang="th">โหมดผู้สูงอายุ (Easy Mode), รองรับการขยายฟอนต์ระบบ 2.0×, Caregiver PIN และครบ 4 ภาษา (EN, TH, ES, HI)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tight" id="in-progress">
+      <div class="wrap split-row">
+        <div class="split-row__aside">
+          <h2 data-lang="en">In the workshop</h2>
+          <h2 data-lang="th">งานที่กำลังพัฒนา</h2>
+          <div class="meta-stack">
+            <span>Status: Active Development</span>
           </div>
         </div>
+        <div>
+          <p data-lang="en">
+            Alongside Open Shelf, the studio is building focused mobile puzzle and arcade games plus small single-purpose utilities. We publish details only when software is ready to hold in your hand.
+          </p>
+          <p data-lang="th">
+            นอกจาก Open Shelf สตูดิโอกำลังพัฒนาเกมแนว Puzzle และ Arcade รวมถึงเครื่องมือขนาดเล็กเฉพาะทาง โดยจะเปิดเผยรายละเอียดเมื่อผลงานพร้อมให้ทดลองใช้งานจริง
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="standards">
+      <div class="wrap split-row">
+        <div class="split-row__aside">
+          <h2 data-lang="en">How software here is built</h2>
+          <h2 data-lang="th">หลักการทำงานของสตูดิโอ</h2>
+        </div>
+
+        <ul class="ruled-list">
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Device-first data</span>
+            <span class="ruled-list__term" data-lang="th">ข้อมูลอยู่กับเจ้าของเครื่อง</span>
+            <p class="ruled-list__desc" data-lang="en">Personal notes, cards, parking records, and emergency contacts remain in private device storage. Uninstalling an app removes everything cleanly.</p>
+            <p class="ruled-list__desc" data-lang="th">โน้ต บัตร ที่จอดรถ และเบอร์ฉุกเฉินเก็บไว้ในพื้นที่ส่วนตัวของเครื่องเท่านั้น เมื่อลบแอปข้อมูลจะถูกลบออกทั้งหมด</p>
+          </li>
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Zero-signal resilience</span>
+            <span class="ruled-list__term" data-lang="th">พร้อมใช้แม้ไม่มีสัญญาณเน็ต</span>
+            <p class="ruled-list__desc" data-lang="en">Core tools open without waiting on a server — whether you are in an underground parking structure, a checkout queue, or airplane mode.</p>
+            <p class="ruled-list__desc" data-lang="th">ฟีเจอร์หลักเปิดใช้งานได้ทันทีโดยไม่ต้องรอเซิร์ฟเวอร์ ไม่ว่าจะอยู่ชั้นใต้ดินลานจอดรถ หน้าแคชเชียร์ หรือเปิดโหมดเครื่องบิน</p>
+          </li>
+          <li class="ruled-list__item">
+            <span class="ruled-list__term" data-lang="en">Honest pricing</span>
+            <span class="ruled-list__term" data-lang="th">ราคาตรงไปตรงมา</span>
+            <p class="ruled-list__desc" data-lang="en">No dark patterns, no intrusive banners, and no subscriptions for offline tools. Essential features stay free; optional Pro upgrades are paid once.</p>
+            <p class="ruled-list__desc" data-lang="th">ไม่กวนใจด้วยป้ายโฆษณา และไม่เก็บรายเดือนสำหรับเครื่องมือออฟไลน์ ฟีเจอร์จำเป็นใช้ฟรี และอัปเกรด Pro จ่ายครั้งเดียวจบ</p>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <div class="footer-brand">SilverStream Labs</div>
-        <p class="footer-sub">Bangkok, Thailand · <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></p>
-      </div>
-      <div class="footer-links">
+    <div class="wrap colophon">
+      <span>SilverStream Labs · Bangkok · <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></span>
+      <div class="colophon__links">
         <a href="./openshelf/">Open Shelf</a>
         <a href="./openshelf/privacy-policy/">Privacy Policy</a>
         <a href="./openshelf/terms-of-service/">Terms of Service</a>
