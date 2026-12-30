@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Open Shelf | SilverStream Labs</title>
+  <meta name="description" content="Privacy Policy for Open Shelf (com.mapman.shelf) developed by SilverStream Labs. Offline-first storage, zero ads, zero analytics tracking.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Thai:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span>SilverStream Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="../../">Studio</a>
+        <a class="nav-link" href="../">Open Shelf</a>
+        <a class="nav-link" href="./" aria-current="page">Privacy</a>
+        <a class="nav-link" href="../terms-of-service/">Terms</a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="th" aria-pressed="false">ไทย</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="doc-hero">
+      <div class="wrap-doc">
+        <div class="eyebrow">Legal · Privacy Policy</div>
+        <h1 class="doc-title" data-lang="en">Privacy Policy for Open Shelf</h1>
+        <h1 class="doc-title" data-lang="th">นโยบายความเป็นส่วนตัวของ Open Shelf</h1>
+        <div class="doc-meta">
+          <span>Developer: SilverStream Labs</span>
+          <span>App ID: com.mapman.shelf</span>
+          <span>Last updated: 2026-12-30</span>
+        </div>
+      </div>
+    </section>
+
+    <article class="doc-body">
+      <div class="wrap-doc">
+        <div class="callout">
+          <p data-lang="en">
+            <strong>Short version:</strong> Open Shelf is offline-first. Your notes, loyalty cards, payment QR codes, parking locations, Medical ID, SOS contacts, and Caregiver PIN stay strictly on your device. We run no cloud accounts, no ad networks, and no analytics trackers.
+          </p>
+          <p data-lang="th">
+            <strong>สรุปสั้น:</strong> Open Shelf ทำงานแบบออฟไลน์เป็นหลัก โน้ต บัตรสมาชิก QR รับเงิน/พร้อมเพย์ หมุดที่จอดรถ ข้อมูลแพทย์ เบอร์ SOS และ Caregiver PIN ถูกเก็บไว้ในเครื่องของคุณเท่านั้น ไม่มีบัญชีคลาวด์ ไม่มีโฆษณา และไม่มีตัวติดตามสถิติผู้ใช้
+          </p>
+        </div>
+
+        <section class="doc-section">
+          <h2 data-lang="en">1. On-Device Data Storage</h2>
+          <h2 data-lang="th">1. การจัดเก็บข้อมูลภายในเครื่อง</h2>
+          <ul data-lang="en">
+            <li>Notes, checklists, loyalty card numbers/barcodes, payment QR payloads, Wi-Fi QR credentials, parking spot coordinates and photos, Medical ID/ICE details, widget layouts, and preferences are stored <strong>locally on your device</strong> in private app storage protected by Android File-Based Encryption.</li>
+            <li>Open Shelf <strong>does not operate any user account system, cloud database, analytics SDK, or advertising tracker</strong>, and Android cloud auto-backup (<code>allowBackup="false"</code>) is disabled to protect your private data.</li>
+            <li>When decoding a barcode or QR code from a screenshot or gallery photo, processing happens 100% locally on your device using the bundled ZXing decoder; images are never uploaded to any server.</li>
+          </ul>
+          <ul data-lang="th">
+            <li>โน้ต เช็กลิสต์ บัตรสมาชิก/บาร์โค้ด ข้อมูล QR รับเงิน/พร้อมเพย์ รหัส Wi-Fi QR พิกัดและรูปถ่ายที่จอดรถ ข้อมูลแพทย์ฉุกเฉิน รูปแบบวิดเจ็ต และการตั้งค่าทั้งหมดถูกจัดเก็บ <strong>เฉพาะภายในเครื่องของคุณ</strong> ภายใต้พื้นที่ส่วนตัวของแอป</li>
+            <li>Open Shelf <strong>ไม่มีระบบบัญชีผู้ใช้ ไม่มีฐานข้อมูลคลาวด์ ไม่มี SDK วิเคราะห์พฤติกรรม และไม่มีเครือข่ายโฆษณา</strong> รวมทั้งปิดระบบสำรองข้อมูลคลาวด์อัตโนมัติของ Android (<code>allowBackup="false"</code>)</li>
+            <li>การถอดรหัส QR หรือบาร์โค้ดจากภาพ Screenshot / รูปในเครื่อง ประมวลผลแบบออฟไลน์ภายในเครื่องทั้งหมดและไม่ส่งภาพออกไปยังเซิร์ฟเวอร์ใดๆ</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2 data-lang="en">2. Encrypted Backups &amp; Caregiver PIN</h2>
+          <h2 data-lang="th">2. การสำรองข้อมูลเข้ารหัสและ Caregiver PIN</h2>
+          <ul data-lang="en">
+            <li>When you manually export a backup in Settings, Open Shelf encrypts your data using <strong>AES-256-GCM</strong> with a passphrase you choose. Your passphrase is never stored or transmitted anywhere.</li>
+            <li>Optional SOS emergency contacts and Caregiver PIN hashes (<code>PBKDF2WithHmacSHA256</code>) remain locally on your device only and are excluded from backup export files.</li>
+          </ul>
+          <ul data-lang="th">
+            <li>เมื่อคุณกดส่งออกไฟล์สำรองข้อมูลด้วยตนเองในหน้าตั้งค่า แอปจะเข้ารหัสข้อมูลด้วย <strong>AES-256-GCM</strong> ตามรหัสผ่านที่คุณกำหนด โดยรหัสผ่านจะไม่ถูกบันทึกหรือส่งออกไปที่ใด</li>
+            <li>เบอร์ติดต่อฉุกเฉิน SOS และค่าแฮชของ Caregiver PIN (<code>PBKDF2WithHmacSHA256</code>) เก็บเฉพาะในเครื่องและไม่ถูกรวมอยู่ในไฟล์สำรองข้อมูล</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2 data-lang="en">3. Optional Permissions</h2>
+          <h2 data-lang="th">3. สิทธิ์การใช้งานแบบเลือกเปิด (Optional Permissions)</h2>
+          <p data-lang="en">Open Shelf requests permissions only when you explicitly enable or tap the corresponding feature. Core features continue to work without granting optional permissions.</p>
+          <p data-lang="th">Open Shelf จะขอสิทธิ์เฉพาะเมื่อคุณเลือกเปิดใช้งานฟีเจอร์ที่เกี่ยวข้องเท่านั้น คุณสามารถใช้งานฟีเจอร์หลักอื่นได้ตามปกติแม้ไม่อนุญาตสิทธิ์เสริมเหล่านี้</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Permission</th>
+                  <th>Purpose (On-Device / User-Initiated Only)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code></td>
+                  <td>Records your parking pin locally or looks up local weather for your current coordinates when requested. Never used for background tracking.</td>
+                </tr>
+                <tr>
+                  <td><code>CAMERA</code></td>
+                  <td>Scans barcodes/QR codes, attaches an optional parking spot photo, or operates the Emergency Kit torch/SOS flashlight.</td>
+                </tr>
+                <tr>
+                  <td><code>ACTIVITY_RECOGNITION</code></td>
+                  <td>Reads on-device daily step counts for the optional Step Counter card.</td>
+                </tr>
+                <tr>
+                  <td><code>READ_CALENDAR</code></td>
+                  <td>Displays upcoming local calendar events inside the optional Calendar card.</td>
+                </tr>
+                <tr>
+                  <td><code>PACKAGE_USAGE_STATS</code></td>
+                  <td>Optional OS access used locally to show mobile data usage on the System Dashboard.</td>
+                </tr>
+                <tr>
+                  <td><code>SYSTEM_ALERT_WINDOW</code> &amp; <code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+                  <td>Optional OS access used strictly when you enable the persistent Screen-Edge Swipe Handle.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2 data-lang="en">4. Network Requests &amp; In-App Purchases</h2>
+          <h2 data-lang="th">4. การเชื่อมต่อเครือข่ายและการซื้อภายในแอป</h2>
+          <ul data-lang="en">
+            <li><strong>Weather (Optional):</strong> Open-Meteo (<code>https://api.open-meteo.com</code>, <code>https://geocoding-api.open-meteo.com</code>) receives only the selected city query or coordinates to return forecast data over HTTPS.</li>
+            <li><strong>Currency Rates (Optional):</strong> Open ER-API (<code>https://open.er-api.com</code>) and Frankfurter (<code>https://api.frankfurter.app</code>) return public reference exchange rates over HTTPS with no personal identifiers.</li>
+            <li><strong>Google Play Billing (Optional Pro Unlock):</strong> One-time Pro purchases are processed exclusively by Google Play Billing. SilverStream Labs does not collect or store your payment card details.</li>
+            <li><strong>Voice Notes:</strong> Voice-to-memo delegates speech recognition to your device's built-in Android speech recognizer intent (<code>RecognizerIntent</code>) without requesting <code>RECORD_AUDIO</code> permission inside Open Shelf.</li>
+          </ul>
+          <ul data-lang="th">
+            <li><strong>สภาพอากาศ (เลือกใช้ได้):</strong> เชื่อมต่อ Open-Meteo ผ่าน HTTPS โดยส่งเฉพาะชื่อเมืองหรือพิกัดที่เลือกเพื่อดึงพยากรณ์อากาศ</li>
+            <li><strong>อัตราแลกเปลี่ยน (เลือกใช้ได้):</strong> เชื่อมต่อ Open ER-API และ Frankfurter ผ่าน HTTPS โดยไม่ส่งข้อมูลระบุตัวตน</li>
+            <li><strong>Google Play Billing (ปลดล็อก Pro):</strong> การชำระเงินดำเนินการผ่านระบบของ Google Play ทั้งหมด ทาง SilverStream Labs ไม่เก็บข้อมูลบัตรหรือบัญชีชำระเงินของคุณ</li>
+            <li><strong>โน้ตด้วยเสียง:</strong> ส่งต่อให้ระบบรู้จำเสียงของ Android (<code>RecognizerIntent</code>) โดยแอปไม่ได้ขอสิทธิ์ <code>RECORD_AUDIO</code> โดยตรง</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2 data-lang="en">5. Data Retention &amp; Deletion</h2>
+          <h2 data-lang="th">5. การเก็บรักษาและการลบข้อมูล</h2>
+          <p data-lang="en">
+            Because SilverStream Labs does not store your personal data on remote servers, you have complete control at all times. You can delete individual notes, cards, or parking pins inside the app, clear app storage in Android Settings, or uninstall Open Shelf to permanently remove all local data.
+          </p>
+          <p data-lang="th">
+            เนื่องจาก SilverStream Labs ไม่ได้เก็บข้อมูลส่วนตัวของคุณไว้บนเซิร์ฟเวอร์ คุณสามารถลบข้อมูลแต่ละรายการในแอป กดล้างข้อมูลแอปในตั้งค่า Android หรือถอนการติดตั้งแอปเพื่อลบข้อมูลทั้งหมดออกจากเครื่องได้ทันที
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2 data-lang="en">6. Contact</h2>
+          <h2 data-lang="th">6. ช่องทางติดต่อ</h2>
+          <p data-lang="en">
+            If you have any questions about this Privacy Policy or Open Shelf, please contact <strong>SilverStream Labs</strong> at
+            <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>.
+          </p>
+          <p data-lang="th">
+            หากมีคำถามเกี่ยวกับนโยบายความเป็นส่วนตัวหรือแอป Open Shelf กรุณาติดต่อ <strong>SilverStream Labs</strong> ได้ที่
+            <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a>
+          </p>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="footer-brand">SilverStream Labs</div>
+        <p class="footer-sub">Open Shelf Privacy Policy · <a href="mailto:silverstreamlabs.app@gmail.com">silverstreamlabs.app@gmail.com</a></p>
+      </div>
+      <div class="footer-links">
+        <a href="../../">Studio Home</a>
+        <a href="../">Open Shelf</a>
+        <a href="../terms-of-service/">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/lang.js"></script>
+</body>
+</html>
